@@ -53,11 +53,20 @@ adb shell "cat /data/local/tmp/model.gguf | run-as com.example.ai_im_demo sh -c 
 2. **预置到 SD 卡**：用户手动将 `model.gguf` 放到 `/sdcard/Download/` 或 `/sdcard/ai_im_demo/models/`，app 会检测并加载
 3. **调试阶段 adb**：若已 root 或使用 debuggable 包，可尝试 `adb push` + `run-as`（与模拟器相同）
 
-## 方式二：内置资源
+## 方式二：内置资源（打进 APK，用户安装即用）
 
-将 `model.gguf` 放到 `assets/models/model.gguf`，并在 `pubspec.yaml` 的 `flutter.assets` 中声明。
+1. 将 `model.gguf` 放到 `assets/models/model.gguf`（或使用项目根目录下的 `models_local/model.gguf`）。
+2. 在项目根目录执行：
+   ```bash
+   ./scripts/build_apk_with_model.sh
+   # 或指定路径: ./scripts/build_apk_with_model.sh /path/to/model.gguf
+   ```
+   也可手动复制后构建：`cp models_local/model.gguf assets/models/ && flutter build apk --release`。
+3. 产物：`build/app/outputs/flutter-apk/app-release.apk`（约 1.3GB）。
 
-- 优点：安装即可用，无需额外操作
+`pubspec.yaml` 已包含 `assets: - assets/models/`，无需再改。应用首次启动会从 APK 内资源解出模型到私有目录并加载。
+
+- 优点：用户安装即可用，无需 adb 或手动放文件
 - 缺点：APK 约 1.3GB，模拟器存储不足时可能 `INSTALL_FAILED_INSUFFICIENT_STORAGE`
 
 ## 验证

@@ -46,3 +46,5 @@ app.*.map.json
 
 # flutter_llama example 自带的 gguf 不纳入本仓库（避免 LFS 缺对象导致 push 失败）
 third_party/flutter_llama/example/assets/models/*.gguf
+# 内置模型由 build_apk_with_model.sh 复制，不提交（避免仓库暴增）
+assets/models/model.gguf

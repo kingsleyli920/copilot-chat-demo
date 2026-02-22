@@ -1,10 +1,12 @@
 模型放置方式（二选一）：
 
-方式一：内置资源（打包进 APK，APK 体积大）
-  将 model.gguf 放到 assets/models/model.gguf
-  注意：1.5B 模型约 1GB，会导致 APK 超过 1.3GB，模拟器可能 INSTALL_FAILED_INSUFFICIENT_STORAGE
+方式一：内置进 APK（用户安装即可用，无需自己放文件）
+  1. 将 model.gguf 放到本目录（assets/models/model.gguf）
+  2. 在项目根目录执行: ./scripts/build_apk_with_model.sh
+     或手动: cp /path/to/model.gguf assets/models/ && flutter build apk --release
+  注意：1.5B 约 1GB，APK 约 1.3GB；模拟器可能 INSTALL_FAILED_INSUFFICIENT_STORAGE
 
-方式二：外部路径（推荐，APK 约 178MB）
+方式二：外部路径（APK 小约 54MB，需用户/开发者 adb push 或放到 SD 卡）
   1. 安装 APK 后，用 adb 推送模型：
      adb push <本地 model.gguf 路径> /data/local/tmp/model.gguf
   2. 复制到 app 私有目录：
