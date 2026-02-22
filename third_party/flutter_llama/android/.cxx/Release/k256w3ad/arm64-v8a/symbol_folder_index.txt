@@ -1,0 +1,1 @@
+/Users/kingsley/projects/favorites/demo app/build/flutter_llama/intermediates/cxx/Release/k256w3ad/obj/arm64-v8a

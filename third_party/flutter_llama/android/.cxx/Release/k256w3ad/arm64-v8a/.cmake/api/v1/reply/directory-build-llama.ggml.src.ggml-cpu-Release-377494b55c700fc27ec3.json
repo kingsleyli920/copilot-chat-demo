@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "build-llama/ggml/src/ggml-cpu",
+		"source" : "/Users/kingsley/projects/favorites/demo app/third_party/flutter_llama/llama.cpp/ggml/src/ggml-cpu"
+	}
+}

@@ -1,0 +1,13 @@
+# Target labels
+ vulkan-shaders-gen
+# Source files and their labels
+/Users/kingsley/.pub-cache/hosted/pub.dev/flutter_llama-1.1.2/android/.cxx/Release/5lwv2j25/arm64-v8a/build-llama/ggml/src/ggml-vulkan/CMakeFiles/vulkan-shaders-gen
+/Users/kingsley/.pub-cache/hosted/pub.dev/flutter_llama-1.1.2/android/.cxx/Release/5lwv2j25/arm64-v8a/build-llama/ggml/src/ggml-vulkan/CMakeFiles/vulkan-shaders-gen.rule
+/Users/kingsley/.pub-cache/hosted/pub.dev/flutter_llama-1.1.2/android/.cxx/Release/5lwv2j25/arm64-v8a/build-llama/ggml/src/ggml-vulkan/CMakeFiles/vulkan-shaders-gen-complete.rule
+/Users/kingsley/.pub-cache/hosted/pub.dev/flutter_llama-1.1.2/android/.cxx/Release/5lwv2j25/arm64-v8a/build-llama/ggml/src/ggml-vulkan/vulkan-shaders-gen-prefix/src/vulkan-shaders-gen-stamp/vulkan-shaders-gen-build.rule
+/Users/kingsley/.pub-cache/hosted/pub.dev/flutter_llama-1.1.2/android/.cxx/Release/5lwv2j25/arm64-v8a/build-llama/ggml/src/ggml-vulkan/vulkan-shaders-gen-prefix/src/vulkan-shaders-gen-stamp/vulkan-shaders-gen-configure.rule
+/Users/kingsley/.pub-cache/hosted/pub.dev/flutter_llama-1.1.2/android/.cxx/Release/5lwv2j25/arm64-v8a/build-llama/ggml/src/ggml-vulkan/vulkan-shaders-gen-prefix/src/vulkan-shaders-gen-stamp/vulkan-shaders-gen-download.rule
+/Users/kingsley/.pub-cache/hosted/pub.dev/flutter_llama-1.1.2/android/.cxx/Release/5lwv2j25/arm64-v8a/build-llama/ggml/src/ggml-vulkan/vulkan-shaders-gen-prefix/src/vulkan-shaders-gen-stamp/vulkan-shaders-gen-install.rule
+/Users/kingsley/.pub-cache/hosted/pub.dev/flutter_llama-1.1.2/android/.cxx/Release/5lwv2j25/arm64-v8a/build-llama/ggml/src/ggml-vulkan/vulkan-shaders-gen-prefix/src/vulkan-shaders-gen-stamp/vulkan-shaders-gen-mkdir.rule
+/Users/kingsley/.pub-cache/hosted/pub.dev/flutter_llama-1.1.2/android/.cxx/Release/5lwv2j25/arm64-v8a/build-llama/ggml/src/ggml-vulkan/vulkan-shaders-gen-prefix/src/vulkan-shaders-gen-stamp/vulkan-shaders-gen-patch.rule
+/Users/kingsley/.pub-cache/hosted/pub.dev/flutter_llama-1.1.2/android/.cxx/Release/5lwv2j25/arm64-v8a/build-llama/ggml/src/ggml-vulkan/vulkan-shaders-gen-prefix/src/vulkan-shaders-gen-stamp/vulkan-shaders-gen-update.rule

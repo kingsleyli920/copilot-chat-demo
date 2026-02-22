@@ -1,0 +1,6 @@
+/Users/kingsley/projects/favorites/demo app/third_party/flutter_llama/android/src/main/cpp/CMakeLists.txt
+/Users/kingsley/projects/favorites/demo app/third_party/flutter_llama/llama.cpp/CMakeLists.txt
+/Users/kingsley/projects/favorites/demo app/third_party/flutter_llama/llama.cpp/ggml/CMakeLists.txt
+/Users/kingsley/projects/favorites/demo app/third_party/flutter_llama/llama.cpp/ggml/src/CMakeLists.txt
+/Users/kingsley/projects/favorites/demo app/third_party/flutter_llama/llama.cpp/ggml/src/ggml-cpu/CMakeLists.txt
+/Users/kingsley/projects/favorites/demo app/third_party/flutter_llama/llama.cpp/src/CMakeLists.txt
