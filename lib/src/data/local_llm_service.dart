@@ -6,6 +6,8 @@ import 'package:flutter_llama/flutter_llama.dart';
 import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';
 
+const MethodChannel _assetChannel = MethodChannel('com.example.ai_im_demo/assets');
+
 class LocalLlmService {
   final FlutterLlama _llama = FlutterLlama.instance;
 
@@ -65,8 +67,16 @@ class LocalLlmService {
     }
 
     try {
-      final ByteData data = await rootBundle.load(assetPath);
-      await target.writeAsBytes(data.buffer.asUint8List(), flush: true);
+      // Copy in chunks via platform channel to avoid loading 1GB+ into Dart (NewExternalTypedData limit)
+      if (Platform.isAndroid) {
+        await _assetChannel.invokeMethod<bool>('copyAssetToFile', <String, dynamic>{
+          'assetPath': assetPath,
+          'targetPath': targetPath,
+        });
+      } else {
+        final ByteData data = await rootBundle.load(assetPath);
+        await target.writeAsBytes(data.buffer.asUint8List(), flush: true);
+      }
       _status = '已从内置资源初始化模型';
       return targetPath;
     } catch (_) {
