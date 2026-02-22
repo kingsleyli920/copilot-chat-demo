@@ -43,3 +43,6 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# flutter_llama example 自带的 gguf 不纳入本仓库（避免 LFS 缺对象导致 push 失败）
+third_party/flutter_llama/example/assets/models/*.gguf
